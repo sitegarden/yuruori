@@ -1,0 +1,44 @@
+/* ==============================
+  Normal page common
+============================== */
+
+.page-top {
+  position: relative;
+  z-index: 2;
+  width: min(980px, calc(100% - 24px));
+  margin: 18px auto 12px;
+}
+
+.page-title-box {
+  border: 2px solid #e6a5c0;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
+    repeating-linear-gradient(
+      90deg,
+      #fff4fa,
+      #fff4fa 18px,
+      #eef9ff 18px,
+      #eef9ff 36px
+    );
+  box-shadow: 3px 3px 0 rgba(169, 75, 119, 0.08);
+  padding: 16px 18px;
+}
+
+.page-title-box h1 {
+  margin: 0 0 8px;
+  color: #c64282;
+  font-size: clamp(32px, 6vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  text-shadow:
+    2px 2px 0 #fff,
+    4px 4px 0 rgba(103, 207, 234, 0.32);
+}
+
+.page-title-box p {
+  margin: 0;
+  color: #66566d;
+  font-weight: 700;
+  line-height: 1.8;
+}
+

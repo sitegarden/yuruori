@@ -1,0 +1,30 @@
+/* ==============================
+  Play page common
+============================== */
+
+.play-page-layout {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 12px;
+  width: min(980px, calc(100% - 24px));
+  margin: 18px auto 24px;
+}
+
+.play-side,
+.play-main {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.portal-box h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.portal-box h2 a:hover {
+  text-decoration: underline;
+}
+
