@@ -1,0 +1,13 @@
+/* 新規ページ専用。既存ページには読み込ませない。 */
+.yuruori-template { max-width: 1100px; margin: 0 auto; padding: 0 16px 32px; }
+.yuruori-template-layout { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 16px; align-items: start; }
+.yuruori-template-side, .yuruori-template-main { display: grid; gap: 16px; min-width: 0; }
+.yuruori-template img { max-width: 100%; height: auto; }
+.yuruori-template .portal-box { min-width: 0; overflow-wrap: anywhere; }
+.yuruori-template .template-stage { border: 3px double var(--border, #ff9dcb); border-radius: var(--radius-sm, 12px); padding: 16px; background: var(--cream, #fff4bf); text-align: center; }
+.yuruori-template button:focus-visible, .yuruori-template a:focus-visible { outline: 3px solid var(--sub-dark, #268eb8); outline-offset: 3px; }
+@media (max-width: 700px) {
+  .yuruori-template { padding-inline: 10px; }
+  .yuruori-template-layout { grid-template-columns: minmax(0, 1fr); }
+  .yuruori-template-main { grid-row: 1; }
+}
