@@ -1,0 +1,11 @@
+# 任意のローカル作業用。リポジトリ直下で実行する場合だけ .py に改名する。
+from pathlib import Path
+for name in ('diary', 'games', 'links', 'ocfa', 'works'):
+    p = Path('pages') / (name + '.html')
+    old = p.read_bytes()
+    target = b'<script src="../app.js"></script>'
+    if old.count(target) == 1:
+        p.write_bytes(old.replace(target, b'<script type="module" src="../app.js"></script>'))
+        print('fixed:', p)
+    else:
+        print('skipped:', p)

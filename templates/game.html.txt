@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ページ名 - ゆるおり</title>
+  <meta name="description" content="ページの説明" />
+  <link rel="icon" href="../favicon.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../assets/css/page-template.css" />
+</head>
+<body>
+  <div class="site-bg">
+    <div id="siteHeader"></div>
+    <main class="yuruori-template">
+      <section class="page-top">
+        <div class="page-title-box">
+          <p class="eyebrow">PLAY</p>
+          <h1>ページ名</h1>
+          <p>ページの説明</p>
+        </div>
+      </section>
+      <div class="yuruori-template-layout">
+        <aside class="yuruori-template-side">
+          <section class="portal-box">
+            <h2>MENU</h2>
+            <ul class="side-link-list">
+              <li><a href="#content">メイン</a></li>
+              <li><a href="../index.html">トップへ戻る</a></li>
+            </ul>
+          </section>
+        </aside>
+        <div class="yuruori-template-main">
+          <section class="portal-box" id="content">
+            <h2>見出し</h2>
+            <div class="template-stage">
+              <p id="gameStatus" role="status">スタートを押してね。</p>
+              <button type="button" class="mini-button" id="gameStart">スタート</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <div id="siteFooter"></div>
+  </div>
+  <script type="module" src="../app.js"></script>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

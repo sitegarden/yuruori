@@ -1,0 +1,7 @@
+// 各ゲームの処理は専用ファイルへ。共通 app.js に追記しない。
+const button = document.querySelector('#gameStart');
+const status = document.querySelector('#gameStatus');
+button.addEventListener('click', () => {
+  status.textContent = 'ゲーム開始！';
+  // ここにゲーム固有の処理を書く。
+});
