@@ -7,7 +7,7 @@ const navLinks = [
   { label: "PROFILE", url: "pages/profile.html" },
   { label: "WORKS", url: "index.html#works" },
   { label: "SAMPLE", url: "index.html#samples" },
-  { label: "REQUEST", url: "index.html#request" },
+
   { label: "EXTRA", url: "index.html#extra" }
 ];
 function makeUrl(url) { return new URL(url, siteRoot).href; }
@@ -23,7 +23,7 @@ function setupSiteHeader() {
 }
 function setupSiteFooter() {
   if (!siteFooter) return;
-  siteFooter.innerHTML = `<footer class="site-footer"><p class="footer-logo">ゆるおり</p><p>ゼロ / Lane の制作と遊びの場所。</p><p class="footer-links">${navLinks.map(link=>`<a href="${makeUrl(link.url)}">${link.label}</a>`).join("<span>/</span>")}</p><p class="footer-small">© ゆるおり</p></footer>`;
+  siteFooter.innerHTML = `<footer class="site-footer"><p class="footer-logo">ゆるおり</p><p>Lane の制作と遊びの場所。</p><p class="footer-links">${navLinks.map(link=>`<a href="${makeUrl(link.url)}">${link.label}</a>`).join("<span>/</span>")}</p><p class="footer-small">© ゆるおり</p></footer>`;
 }
 function setupMobileNav() {
   const navToggle = document.getElementById("navToggle");
