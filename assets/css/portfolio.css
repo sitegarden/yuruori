@@ -204,12 +204,12 @@
 .pf-home #works .pf-cover small{font-size:8px;font-family:Verdana,sans-serif;letter-spacing:.05em}
 .pf-catalog{background:#f6fbffeb;color:#2d4f72;border:1px solid #9cb8cf;box-shadow:1px 1px #23456c33;font-size:8px;top:5px;left:5px;z-index:2}
 .pf-open-mark{font-size:10px;right:4px;bottom:4px;background:#fff9;color:#224c73;border:1px solid #abc1d5;padding:0 3px;line-height:1.4}
-.pf-home #works .pf-cover-space{background-image:linear-gradient(transparent 40%,#10234bd9 78%),url("../decor/space.svg");color:#fff9dc}
-.pf-home #works .pf-cover-draw{background-image:linear-gradient(transparent 38%,#ccebf4ef 75%),url("../decor/draw.svg");color:#204b6a}
-.pf-home #works .pf-cover-moon{background-image:linear-gradient(transparent 40%,#393563e8 78%),url("../decor/moon.svg");color:#fff8d9}
-.pf-home #works .pf-cover-comic{background-image:linear-gradient(transparent 40%,#f9edc3f2 78%),url("../decor/comic.svg");color:#56432d}
-.pf-home #works .pf-cover-aqua{background-image:linear-gradient(transparent 40%,#c4ede9ee 78%),url("../decor/aqua.svg");color:#1b5761}
-.pf-home #works .pf-cover-cafe{background-image:linear-gradient(transparent 40%,#f8e6c9f2 78%),url("../decor/cafe.svg");color:#62432d}
+.pf-home #works .pf-cover-space{background-image:url("../decor/space.png");color:#fff9dc}
+.pf-home #works .pf-cover-draw{background-image:url("../decor/draw.png");color:#204b6a}
+.pf-home #works .pf-cover-moon{background-image:url("../decor/moon.png");color:#fff8d9}
+.pf-home #works .pf-cover-comic{background-image:url("../decor/comic.png");color:#56432d}
+.pf-home #works .pf-cover-aqua{background-image:url("../decor/aqua.png");color:#1b5761}
+.pf-home #works .pf-cover-cafe{background-image:url("../decor/cafe.png");color:#62432d}
 .pf-card-body{padding:9px 8px 7px}.pf-tag{font-size:9px;background:linear-gradient(#fff,#e0edf7);border:1px solid #acc2d6;border-radius:0;color:#3d6183;letter-spacing:.03em}.pf-card-body h3{border-left:3px solid #86acd1;padding-left:6px;color:#264f76;font-size:14px}.pf-card-body p{line-height:1.7;font-size:12px}
 .pf-button,.pf-work .pf-work-link{border:1px solid #7394b1;border-radius:2px;background:linear-gradient(#fff 0%,#e8f2fa 46%,#c7dcee 49%,#e0edf7 100%);box-shadow:inset 1px 1px #fff,inset -1px -1px #9db7cd,1px 2px #bfd0df;color:#254e75}
 .pf-primary{background:linear-gradient(#80b0df,#4e84ba 47%,#35669b 49%,#6698c6);color:#fff;text-shadow:0 1px #30567b}
@@ -217,3 +217,13 @@
 .pf-directory a{background:linear-gradient(90deg,#e4eff8 0 27px,transparent 27px);padding-left:3px}.pf-profile img{border:3px ridge #94b6d2;box-shadow:2px 2px #c2d6e6}.pf-counter>strong{background:repeating-linear-gradient(90deg,#142e49 0 20px,#2e4a62 20px 21px);color:#d9f6ff;text-shadow:0 0 6px #a7e6ff;box-shadow:inset 0 2px 5px #0005}.pf-banner{width:110px;min-width:0;background:repeating-linear-gradient(135deg,#eff7ff 0 6px,#d8e8f5 6px 12px);border:3px double #648aaf;box-shadow:1px 2px #b1c9dc}.pf-sample{border:1px dashed #8caac5;background:linear-gradient(#fff,#ecf5fc)}.pf-link-grid{gap:2px;background:#b4cce0;border:1px solid #9ab6d0}.pf-link-grid a{background:linear-gradient(#fff,#eef6fc);padding:9px 8px}.pf-link-grid a:hover{background:#fff1c8}
 @media(max-width:699px){.pf-home #works .pf-cover{min-height:128px;padding:22px 4px 12px}.pf-home #works .pf-cover strong{font-size:clamp(12px,3.6vw,15px)}.pf-home #works .pf-cover small{font-size:7px}.pf-card-body h3{font-size:13px}.pf-intro-body{padding:12px}.pf-bar h2 small{margin-left:4px}.pf-work{padding:2px}}
 @media(prefers-reduced-motion:reduce){.pf-work{transition:none}}
+
+/* 作品バナー：PNGの全体を表示。画像内の文字と重複する装飾を非表示。 */
+.pf-home #works .pf-cover:is(.pf-cover-space,.pf-cover-draw,.pf-cover-moon,.pf-cover-comic,.pf-cover-aqua,.pf-cover-cafe) {
+  display:block; width:100%; min-height:0; height:auto; aspect-ratio: 2.5 / 1;
+  padding:0; background-size:contain; background-position:center; background-repeat:no-repeat;
+  background-color:#f4f8ff; box-shadow:none;
+}
+.pf-home #works .pf-cover:is(.pf-cover-space,.pf-cover-draw,.pf-cover-moon,.pf-cover-comic,.pf-cover-aqua,.pf-cover-cafe) > * { display:none; }
+.pf-home #works .pf-cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+@media(max-width:699px) { .pf-home #works .pf-cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
