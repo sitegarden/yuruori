@@ -1,13 +1,9 @@
-/* 共通機能：初期化順を維持 */
-import "./assets/js/layout.js";
-import "./assets/js/counter.js";
-import "./assets/js/post-validation.js";
-import "./assets/js/clap.js";
-import "./assets/js/fortune.js";
-import "./assets/js/guestbook.js";
-import "./assets/js/admin.js";
-import "./assets/js/cats.js";
-import "./assets/js/secret.js";
-import "./assets/js/links.js";
-import "./assets/js/tweets.js";
-import "./assets/js/board.js";
+import { setupSiteHeader, setupSiteFooter, setupMobileNav, setupCurrentNav } from "./assets/js/layout.js";
+setupSiteHeader(); setupSiteFooter(); setupMobileNav(); setupCurrentNav();
+const modules = ["links", "counter", "post-validation", "clap", "fortune", "guestbook", "admin", "cats", "secret", "tweets", "board"];
+(async () => {
+  for (const name of modules) {
+    try { await import(`./assets/js/${name}.js`); }
+    catch (error) { console.error(`ゆるおり: ${name} の読み込みに失敗`, error); }
+  }
+})();
