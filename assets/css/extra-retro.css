@@ -1,0 +1,188 @@
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .top-message,:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .top-status,:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .portal-box{border: 2px solid #a5c3e6;box-shadow: 3px 3px 0 rgba(75, 118, 169, 0.08);}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .top-message h1{color: #427fc6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .top-status h2,:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .portal-box h2{border-bottom: 1px solid #a5c3e6;background:
+    linear-gradient(#ecf2fa, #fff7fb);color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .top-status div{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .top-status dt{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .side-link-list li{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .side-link-list a{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .side-link-list a::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .news-list article{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .news-list time{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .category-table{border-top: 1px dotted #a5c3e6;border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .category-table a{border-right: 1px dotted #a5c3e6;border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .category-table strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .category-table strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .simple-work-list a{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .simple-work-list span{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .mini-button{border: 2px outset #a6c4e7;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .top-illust-wrap{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .top-illust{border: 2px solid #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .illust-caption strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .visitor-counter{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .visitor-counter strong{border: 3px inset #a6c4e7;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .counter-mini-info{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .counter-mini-info p + p{border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .counter-mini-info span{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .counter-message{color: #4b76a9  !important;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .big-counter-display{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .big-counter-display strong{border: 4px inset #a6c4e7;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .kiriban-note{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .kiriban-grid{border-top: 1px dotted #a5c3e6;border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .kiriban-grid div{border-right: 1px dotted #a5c3e6;border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .kiriban-grid strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .kiriban-grid strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-label{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-button{border: 4px outset #a6c4e7;background:
+    linear-gradient(#fff8df, #dfeaf6);color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-button:hover{background:
+    linear-gradient(#fff3b8, #d1e0f2);}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-count strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-result{border: 1px dotted #a5c3e6;color: #4b76a9  !important;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-message-form label{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-message-form input,:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-message-form textarea{border: 2px inset #a6c4e7;color: #2a3036;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .form-status{color: #4b76a9  !important;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-log-item{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .clap-log-head strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-entry-head{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-entry-head time{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-entry-head span{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-entry h3{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-entry h3::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-log-list article{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-log-list time{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-log-list strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-archive-table a{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .diary-archive-table strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .fortune-label{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .fortune-display{border: 3px ridge #a6c4e7;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .fortune-display strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .fortune-button{border: 4px outset #a6c4e7;background:
+    linear-gradient(#fff8df, #dfeaf6);color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .fortune-button:hover{background:
+    linear-gradient(#fff3b8, #d1e0f2);}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .lucky-table{border-top: 1px dotted #a5c3e6;border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .lucky-table div{border-right: 1px dotted #a5c3e6;border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .lucky-table strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .lucky-table strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .guestbook-form label{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .guestbook-form input,:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .guestbook-form textarea{border: 2px inset #a6c4e7;color: #2a3036;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .guestbook-item{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .guestbook-head strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .guestbook-site a,:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .guestbook-site span{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-window{border: 4px ridge #a6c4e7;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-face{border: 4px solid #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-ear{border: 4px solid #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-eye{background: #2a3036;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-mouth{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-talk-box{border: 2px dashed #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-talk-box strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-button{border: 4px outset #a6c4e7;background:
+    linear-gradient(#fff8df, #dfeaf6);color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-button:hover{background:
+    linear-gradient(#fff3b8, #d1e0f2);}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-profile-card{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-profile-card:nth-child(odd){border-right: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-profile-icon{border: 3px ridge #a6c4e7;background:
+    linear-gradient(#fff8df, #dfeaf6);color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-profile-card strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-profile-card span{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-fortune-label{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-fortune-result{border: 3px ridge #a6c4e7;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-fortune-result strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-memo-list article{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-memo-list strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .cat-photo-box{border: 3px ridge #a6c4e7;background:
+    linear-gradient(#fff8df, #dfeaf6);}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .secret-key{border: 5px ridge #a6c4e7;background:
+    radial-gradient(circle at top, #fff8df, #dfeaf6);color: #4b76a9;box-shadow:
+    inset 0 0 0 6px rgba(255, 255, 255, 0.55),
+    0 8px 20px rgba(75, 118, 169, 0.16);}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .secret-message-box{border: 2px dashed #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .secret-message-box strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .secret-button{border: 4px outset #a6c4e7;background:
+    linear-gradient(#fff8df, #dfeaf6);color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .secret-button:hover{background:
+    linear-gradient(#fff3b8, #d1e0f2);}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .secret-result{border: 2px inset #a6c4e7;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .treasure-grid{border-top: 1px dotted #a5c3e6;border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .treasure-grid article{border-right: 1px dotted #a5c3e6;border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .treasure-grid strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .treasure-grid strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-door{border: 5px ridge #a6c4e7;background:
+    linear-gradient(#dfeaf6, #fff8df);}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-door span{border: 3px outset #a6c4e7;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-message strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-box-grid{border-top: 1px dotted #a5c3e6;border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-box-grid article{border-right: 1px dotted #a5c3e6;border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-box-grid strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-box-grid strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-box-grid span{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-note-list article{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-note-list time{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .storage-note-list strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-mark{border: 4px ridge #a6c4e7;background:
+    linear-gradient(#dfeaf6, #fff8df);color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-intro-text strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-owner-box article{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-owner-box strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-owner-box strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-card-grid{border-top: 1px dotted #a5c3e6;border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-card-grid article{border-right: 1px dotted #a5c3e6;border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-card-grid strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-card-grid span{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-creative-table{border-top: 1px dotted #a5c3e6;border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-creative-table article{border-right: 1px dotted #a5c3e6;border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-creative-table strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-creative-table strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-link-box a{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .type-link-box strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-mark{border: 4px ridge #a6c4e7;background:
+    linear-gradient(#dfeaf6, #fff8df);color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-intro-text strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-track-card{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-track-head strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-track-head strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-track-head span{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-type-grid{border-top: 1px dotted #a5c3e6;border-left: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-type-grid article{border-right: 1px dotted #a5c3e6;border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-type-grid strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-type-grid span{border: 1px dashed #85addd;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-note-list article{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-note-list strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-note-list strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-link-box a{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-link-box strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .music-notice code{border: 1px solid #a5c3e6;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .common-link-box a{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .common-link-box strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .tweet-form label{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .tweet-form textarea{border: 2px inset #a6c4e7;color: #2a3036;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .tweet-item{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .tweet-head strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .tweet-like-button{border: 2px outset #a6c4e7;color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .tweet-like-button:hover{background: #dfeaf6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .tweet-login-box{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .board-form label{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .board-form input,:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .board-form textarea{border: 2px inset #a6c4e7;color: #2a3036;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .board-item{border-bottom: 1px dotted #a5c3e6;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .board-item-head strong{color: #4b76a9;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .board-item-head strong::before{color: #85addd;}
+:where(.play-page-layout:not(:has(#adminLoginForm, #adminPanel)), .diary-page-layout, .music-page-layout, .type-page-layout) .board-item-name{border: 1px dashed #85addd;color: #4b76a9;}
+
+/* Shared retro windows; only older page layouts. */
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) .portal-box{border:1px solid #789bbd;border-radius:3px;background:#f9fcff;box-shadow:3px 3px #9ebbd84d,inset 0 0 0 2px white;min-width:0}
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) .portal-box>h2{background:linear-gradient(#f0f8ff,#c9e0f4 45%,#a9c9e5 46%,#d5e9f8);color:#244d76;border-bottom:1px solid #84a6c5;text-shadow:0 1px white;padding:9px 12px;font-size:14px;letter-spacing:.04em}
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) .side-link-list li{border-color:#b7cfe3}
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) .side-link-list a::before{color:#608bb6}
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) .mini-button{border:1px solid #789bbd;background:linear-gradient(#fff,#dcebf8 48%,#bfd7ee 49%,#e6f2fb);box-shadow:1px 2px #a8bed4;color:#254e75;min-height:40px;border-radius:2px;cursor:pointer}
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) :is(input:not([type=checkbox]):not([type=radio]),textarea,select){border-color:#a0bed8;max-width:100%}
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) :focus-visible{outline:3px solid #286ea7;outline-offset:2px}
+.site-bg:has(.diary-page-layout,.music-page-layout,.type-page-layout) .page-title-box{background:linear-gradient(115deg,#fff,#dceefa);border:3px double #9ebbd6}
+.site-bg:has(.diary-page-layout,.music-page-layout,.type-page-layout) .page-title-box h1{color:#285b8a;text-shadow:2px 2px white,3px 3px #bdd7ee}
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) audio{max-width:100%}
+:where(.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout) [id]{scroll-margin-top:100px}
+@media(max-width:760px){.play-page-layout,.diary-page-layout,.music-page-layout,.type-page-layout{grid-template-columns:minmax(0,1fr);width:calc(100% - 20px)}.play-page-layout>* ,.diary-page-layout>*,.music-page-layout>*,.type-page-layout>*{min-width:0}}
+/* Game center */
+.ga-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,280px);align-items:center;gap:24px;padding:clamp(18px,4vw,40px);background:radial-gradient(circle at 85% 25%,#d9dcff,transparent 60%),repeating-linear-gradient(90deg,#fff8 0 1px,transparent 1px 24px),linear-gradient(120deg,#f9fdff,#d7e9fa)}
+.ga-kicker,.ga-chip{font:700 10px/1.5 Verdana,sans-serif;color:#365b85;border:1px solid #9dbbd8;background:#fff7d6;padding:3px 7px;display:inline-block}.ga h1{font-size:clamp(27px,5vw,54px);line-height:1.25;color:#285b8e;text-shadow:2px 2px white,4px 4px #bdd5ed;margin:12px 0}.ga-hero p{font-size:14px}.ga-machine{border:4px ridge #a0bddd;padding:10px;background:linear-gradient(90deg,#d3e5f7,#f9fcff,#aac7e5);box-shadow:6px 6px #a5bfd666;transform:rotate(2deg);max-width:280px;width:100%;justify-self:center}.ga-marquee,.ga-base{font:900 11px/1.6 monospace;text-align:center;color:#31577d;background:#fff4c9;border:2px inset #acbfd5;padding:7px}.ga-screen{margin:8px 0;min-height:120px;border:5px inset #9bb9d9;background:repeating-linear-gradient(0deg,#101f36 0 3px,#142940 3px 4px);color:#b9f8ff;display:grid;align-content:center;justify-items:center;gap:5px;text-shadow:0 0 8px #69ccff;font-family:monospace}.ga-screen span{font-size:30px}.ga-screen small{font-size:9px}.ga-controls{display:flex;justify-content:space-between;align-items:center;padding:4px 12px 10px;color:#6c88c8;font-size:25px;letter-spacing:5px}.ga-controls i{display:block;width:25px;height:25px;border-radius:50%;background:radial-gradient(circle at 30% 25%,white,#84a8dc 30%,#365b93);box-shadow:0 4px #536f8f}.ga-list{margin-top:16px}.ga-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:12px}.ga-card{display:flex;flex-direction:column;background:#fff;border:1px solid #8eafce;padding:3px;box-shadow:2px 2px #c6d9ed;min-width:0}.ga-card>a{display:block}.ga-card img{display:block;width:100%;aspect-ratio:2.5;object-fit:contain;background:#e7f3ff}.ga-card-body{padding:8px;display:flex;flex-direction:column;align-items:flex-start;flex:1;gap:4px}.ga-card h3{font-size:14px;color:#284f76;margin:0;overflow-wrap:anywhere}.ga-card p{font-size:12px;margin:0 0 6px}.ga-card .pf-button{align-self:stretch;margin-top:auto;min-height:44px}.ga-extra{display:flex;flex-wrap:wrap;gap:8px;padding:12px}.ga-extra a{border:1px solid #abc3da;background:#edf6ff;padding:8px 12px;color:#285b8a;text-decoration:none;font-size:13px}.ga a:focus-visible{outline:3px solid #286ea7;outline-offset:2px}@media(max-width:699px){.ga-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:7px;gap:7px}.ga-hero{grid-template-columns:1fr;gap:16px}.ga-machine{max-width:190px}.ga-card-body{padding:5px}.ga-card h3{font-size:12px}.ga-card p{font-size:11px}}
