@@ -1,133 +1,83 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>ゆるおり - サイトは遊ぶ場所</title>
-  <meta name="description" content="ゆるおりは、創作・ゲーム・診断・日記・小さな遊びを置いておく個人サイトです。" />
-
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link rel="apple-touch-icon" href="favicon.png" />
-
-  <meta property="og:title" content="ゆるおり" />
-  <meta property="og:description" content="創作と遊びを置いておく、ゆるい個人サイト。" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://yuruori.com/" />
-  <meta property="og:image" content="https://yuruori.com/ogp.png" />
-  <meta property="og:site_name" content="ゆるおり" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="ゆるおり" />
-  <meta name="twitter:description" content="創作と遊びを置いておく、ゆるい個人サイト。" />
-  <meta name="twitter:image" content="https://yuruori.com/ogp.png" />
-
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ゆるおり｜ゼロのポートフォリオ</title>
+  <meta name="description" content="ゼロ（Lane）の個人ポートフォリオ。Webサイト、ゲーム、診断、創作と小さな遊び。">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="canonical" href="https://yuruori.com/">
+  <meta property="og:title" content="ゆるおり｜ゼロのポートフォリオ">
+  <meta property="og:description" content="作ること、遊ぶこと、好きなこと。ゼロの制作物と個人サイト。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yuruori.com/">
+  <meta property="og:image" content="https://yuruori.com/ogp.png">
+  <meta property="og:site_name" content="ゆるおり">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ゆるおり｜ゼロのポートフォリオ">
+  <meta name="twitter:description" content="Webサイト・ゲーム・創作の制作物を紹介しています。">
+  <meta name="twitter:image" content="https://yuruori.com/ogp.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
   <div class="site-bg">
     <div id="siteHeader"></div>
-
-   <main>
-  <section class="portal-top">
-    <div class="top-message">
-      <p class="eyebrow">Welcome to ゆるおり</p>
-      <h1>サイトは、遊ぶ場所。</h1>
-      <p>
-        創作・ゲーム・診断・日記・小さな実験を置いておく個人サイトです。
-        表は見やすく、奥はちょっと迷路。
-      </p>
-    </div>
-
-    <div class="top-status">
-      <h2>ゆるおり情報</h2>
-      <dl>
-        <div>
-          <dt>状態</dt>
-          <dd>ゆるく増築中</dd>
+    <main class="pf-home" id="main">
+      <div class="pf-welcome"><span>✦ WELCOME TO YURUORI ✦</span><span>個人サイト / PORTFOLIO</span></div>
+      <section class="pf-intro pf-window" aria-labelledby="intro-title">
+        <div class="pf-bar"><span>✦ はじめまして！</span><span aria-hidden="true">◇ □ ×</span></div>
+        <div class="pf-intro-body">
+          <div class="pf-intro-copy">
+            <span class="pf-kicker">WEB / GAME / CREATIVE</span>
+            <h1 id="intro-title">好きなことを、<br>かたちに。</h1>
+            <p class="pf-byline">ゼロ <small>（Lane）</small> の個人ポートフォリオ</p>
+            <p>Webサイトやミニゲーム、診断、創作など。思いついたアイデアを形にするのが好きです。ここには自分で作ったものや、制作サンプルをまとめています。</p>
+            <div class="pf-actions"><a class="pf-button pf-primary" href="#works">作品を見る <span aria-hidden="true">›</span></a><a class="pf-button" href="pages/profile.html">自己紹介</a></div>
+          </div>
+          <div class="pf-art"><img src="images/top-illust.png" alt="ゆるおりの看板イラスト"><span>✧ ゆるおりの看板イラスト ✧</span></div>
         </div>
-        <div>
-          <dt>発見ページ</dt>
-          <dd>???</dd>
+      </section>
+      <div class="pf-columns">
+        <div class="pf-main">
+          <section class="pf-window" id="works" aria-labelledby="works-title">
+            <div class="pf-bar"><h2 id="works-title">WORKS <small>制作したもの</small></h2><span>✦</span></div>
+            <div class="pf-body">
+              <p class="pf-section-lead">自主制作のWebサイトやゲームをピックアップ。</p>
+              <div class="pf-cards">
+                <article class="pf-work"><a class="pf-cover pf-cover-pink" href="https://ocfa.jp" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✿</span><strong>OCFA.jp</strong><small>ORIGINAL CHARACTER</small></a><div class="pf-card-body"><span class="pf-tag">自主制作</span><h3>OCFA.jp</h3><p>オリキャラのプロフィール・創作関連サイト。</p><a href="https://ocfa.jp" target="_blank" rel="noopener noreferrer">サイトを見る ↗</a></div></article>
+                <article class="pf-work"><a class="pf-cover pf-cover-blue" href="https://estp.jp" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">⚡</span><strong>ESTP.jp</strong><small>PERSONALITY &amp; PLAY</small></a><div class="pf-card-body"><span class="pf-tag">自主制作</span><h3>ESTP.jp</h3><p>性格やタイプをテーマにした遊びのサイト。</p><a href="https://estp.jp" target="_blank" rel="noopener noreferrer">サイトを見る ↗</a></div></article>
+                <article class="pf-work"><a class="pf-cover pf-cover-yellow" href="type/index.html"><span aria-hidden="true">★</span><strong>タイプ診断</strong><small>DIAGNOSIS</small></a><div class="pf-card-body"><span class="pf-tag">自主制作</span><h3>タイプ診断</h3><p>自分のタイプを楽しみながら探す診断コンテンツ。</p><a href="type/index.html">遊んでみる ›</a></div></article>
+              </div>
+              <div class="pf-bottom"><a class="pf-button" href="pages/works.html">制作物一覧へ ›</a></div>
+            </div>
+          </section>
+          <section class="pf-window" id="samples" aria-labelledby="samples-title">
+            <div class="pf-bar pf-bar-blue"><h2 id="samples-title">SAMPLE <small>制作サンプル</small></h2><span>◇</span></div>
+            <div class="pf-body"><p class="pf-section-lead">実際に開いて見られる、小さなWebサイトの見本。</p>
+              <article class="pf-sample"><div class="pf-sample-icon" aria-hidden="true">▤</div><div><span class="pf-tag">プロフィール</span><h3>Laneの自己紹介</h3><p>画像とプロフィールをまとめたシンプルな個人ページ。</p><a href="site/lane/">サンプルを見る ›</a></div></article>
+              <p class="pf-note">今後、イラスト・活動者・創作紹介などのサンプルも追加予定です。</p>
+            </div>
+          </section>
+          <section class="pf-window" id="request" aria-labelledby="request-title">
+            <div class="pf-bar pf-bar-yellow"><h2 id="request-title">REQUEST <small>制作依頼</small></h2><span>✉</span></div>
+            <div class="pf-body"><p class="pf-section-lead">プロフィールサイトや作品紹介ページなど、Web制作の依頼について。</p><div class="pf-status"><strong>受付案内を準備中</strong><p>受付状況や依頼方法は、決まり次第こちらに掲載します。</p></div><div class="pf-chips"><span>自己紹介</span><span>作品展示</span><span>活動紹介</span><span>創作サイト</span></div><p class="pf-note">依頼制作の実績は、掲載許可を得たものを紹介していきます。</p></div>
+          </section>
+          <section class="pf-window" id="extra" aria-labelledby="extra-title">
+            <div class="pf-bar"><h2 id="extra-title">EXTRA <small>ちょっと寄り道</small></h2><span>✧</span></div>
+            <div class="pf-body"><p class="pf-section-lead">昔ながらの個人サイトらしい遊び場も、こっそり残しています。</p><div class="pf-link-grid"><a href="play/index.html">探検入口 ›</a><a href="play/clap.html">Web拍手 ›</a><a href="play/guestbook.html">足あと帳 ›</a><a href="play/fortune.html">今日の占い ›</a><a href="play/cats.html">猫の部屋 ›</a><a href="play/board.html">掲示板 ›</a><a href="play/tweets.html">つぶやき ›</a><a href="pages/diary.html">日記 ›</a><a href="pages/games.html">ゲーム ›</a><a href="pages/stamps.html">スタンプ ›</a><a href="notes/type.html">タイプノート ›</a><a href="notes/music.html">音楽 ›</a><a href="notes/profile-book.html">プロフィール帳 ›</a><a href="pages/links.html">リンク集 ›</a><a href="pages/about.html">サイトについて ›</a><a href="pages/ocfa.html">OCFA案内 ›</a></div></div>
+          </section>
         </div>
-        <div>
-          <dt>管理人</dt>
-          <dd>Lane / ゼロ</dd>
-        </div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="portal-layout">
-    <aside class="portal-side">
-  <section class="portal-box illust-box">
-    <h2>ピックアップ</h2>
-
-    <div class="top-illust-wrap">
-      <img src="images/top-illust.png" alt="ゆるおりのイラスト" class="top-illust" />
-    </div>
-
-    <div class="illust-caption">
-      <strong>今月の1枚</strong>
-      <p>
-        ゆるおりの看板イラスト。
-      </p>
-    </div>
-  </section>
-
-  <section class="portal-box counter-box">
-    <h2><a href="play/counter.html">訪問者カウンター</a></h2>
-
-    <div class="visitor-counter">
-      <p>あなたは</p>
-      <strong id="visitorCount">000001</strong>
-      <p>人目の訪問者です</p>
-    </div>
-
-    <div class="counter-mini-info">
-      <p>本日：<span id="todayCount">---</span></p>
-      <p>昨日：<span id="yesterdayCount">---</span></p>
-    </div>
-
-    <p class="counter-message" id="counterMessage">
-      ようこそ、ゆるおりへ。
-    </p>
-  </section>
-
-  <section class="portal-box">
-    <h2>探検入口</h2>
-    <p>
-      ナビに出していないページもあります。
-    </p>
-    <p>
-      <a class="mini-button" href="play/index.html">探検する</a>
-    </p>
-  </section>
-
-  <section class="portal-box">
-    <h2>ミニ案内</h2>
-    <ul class="side-link-list">
-      <li>表のページ：ちゃんとしてる</li>
-      <li>奥のページ：遊び多め</li>
-      <li>隠しページ：そのうち作る</li>
-    </ul>
-  </section>
-
-  <section class="portal-box">
-    <h2>管理人メモ</h2>
-    <p>
-      平成っぽいとは言わないけど、平成っぽい空気は好き。
-    </p>
-  </section>
-</aside>
-    
-  </section>
-</main>
-
+        <aside class="pf-side" aria-label="管理人とサイト情報">
+          <section class="pf-window"><div class="pf-bar"><h2>PROFILE</h2><span>♡</span></div><div class="pf-body pf-profile"><img src="images/profile-icon.png" alt="ゼロのプロフィールアイコン"><strong>ゼロ / Lane</strong><span>Web・ゲーム・創作</span><p>ゆるおりの管理人。作ることと遊ぶことが好き。</p><a class="pf-button" href="pages/profile.html">もっと見る ›</a></div></section>
+          <section class="pf-window"><div class="pf-bar pf-bar-blue"><h2><a href="play/counter.html">ACCESS COUNTER</a></h2><span>✦</span></div><div class="pf-body pf-counter"><p>あなたは</p><strong id="visitorCount" aria-live="polite">------</strong><p>人目の訪問者です</p><div class="pf-count-small"><span>今日 <b id="todayCount">---</b></span><span>昨日 <b id="yesterdayCount">---</b></span></div><p id="counterMessage">ようこそ、ゆるおりへ。</p></div></section>
+          <section class="pf-window"><div class="pf-bar pf-bar-yellow"><h2>LINK FREE</h2><span>☆</span></div><div class="pf-body pf-sitebadge"><a href="https://yuruori.com/" class="pf-banner">✦ ゆるおり ✦<small>YURUORI.COM</small></a><p>リンクについては<a href="pages/links.html">こちら</a>。</p></div></section>
+        </aside>
+      </div>
+      <p class="pf-end">✧ Thank you for visiting! ✧</p>
+    </main>
     <div id="siteFooter"></div>
   </div>
-
   <script type="module" src="app.js"></script>
 </body>
 </html>
