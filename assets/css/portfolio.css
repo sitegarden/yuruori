@@ -144,3 +144,29 @@
 @media(max-width:800px){.pf-columns{grid-template-columns:165px minmax(0,1fr);gap:10px}.pf-intro-body{padding:20px}.pf-cover{min-height:115px}.pf-cover strong{overflow-wrap:anywhere}.pf-cover small{letter-spacing:0}}
 @media(max-width:600px){.pf-home{width:calc(100% - 20px)}.pf-intro-body{grid-template-columns:minmax(0,1fr) 100px;gap:10px;padding:14px}.pf-intro h1{font-size:clamp(24px,6vw,32px)}.pf-intro p{font-size:13px}.pf-art{padding:3px}.pf-art span{font-size:9px}.pf-actions{margin-top:12px}.pf-columns{grid-template-columns:minmax(0,1fr)}.pf-main{grid-column:1;grid-row:1}.pf-side{grid-column:1;grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr))}.pf-directory{display:none}.pf-side> :last-child{grid-column:1/-1}.pf-cover{aspect-ratio:1.7;min-height:100px}.pf-cover strong{font-size:14px}.pf-cover small{font-size:8px}.pf-cover>span{font-size:22px}.pf-card-body{padding:8px}.pf-card-body h3{overflow-wrap:anywhere;font-size:14px}.pf-path-right{display:none}}
 @media(max-width:360px){.pf-intro-body{grid-template-columns:1fr}.pf-art{max-width:140px}.pf-cards,.pf-side{grid-template-columns:1fr}.pf-cover{aspect-ratio:2.4}}
+
+/* 制作物一覧：端末の表示幅に合わせて列数を調整 */
+.pf-home #works .pf-cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.pf-columns:not(:has(> .pf-side)) > .pf-main { grid-column:1 / -1; grid-row:1; }
+/* タブレットではサイドバーを下に移し、作品の横幅を確保する */
+@media (max-width:1000px) {
+  .pf-columns { grid-template-columns:minmax(0,1fr); }
+  .pf-main { grid-column:1; grid-row:1; }
+  .pf-side { grid-column:1; grid-row:2; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .pf-side > :last-child { grid-column:1 / -1; }
+}
+@media (max-width:699px) {
+  .pf-home #works .pf-cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .pf-home #works .pf-cover { aspect-ratio:auto; min-height:110px; padding:23px 5px 15px; }
+  .pf-home #works .pf-cover strong { font-size:clamp(12px,3.5vw,15px); overflow-wrap:anywhere; }
+  .pf-home #works .pf-cover small { font-size:8px; overflow-wrap:anywhere; }
+  .pf-home #works .pf-card-body { padding:8px; }
+  .pf-home #works .pf-card-body h3 { font-size:13px; overflow-wrap:anywhere; }
+  .pf-home #works .pf-work-link { min-height:44px; white-space:normal; overflow-wrap:anywhere; gap:3px; }
+}
+@media (max-width:360px) {
+  .pf-side { grid-template-columns:minmax(0,1fr); }
+  .pf-home #works .pf-body { padding:8px; }
+  .pf-home #works .pf-card-body { padding:6px; }
+  .pf-home #works .pf-tag { font-size:9px; padding:2px 3px; }
+}
