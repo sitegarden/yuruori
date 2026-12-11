@@ -170,3 +170,50 @@
   .pf-home #works .pf-card-body { padding:6px; }
   .pf-home #works .pf-tag { font-size:9px; padding:2px 3px; }
 }
+
+/* 水色のレトロウェブ：細部の装飾と作品棚 */
+.pf-desktop{background-color:#e4f1fa;background-image:radial-gradient(circle,#729cbd55 1px,transparent 1.5px),repeating-linear-gradient(0deg,transparent 0 39px,#a3c4df26 39px 40px),linear-gradient(120deg,#d9eaf7,#f4f9fd 50%,#d9e4f4);background-size:10px 10px,100% 40px,100% 100%}
+.pf-desktop::before{opacity:.12}
+.pf-home{--pf-ink:#29435f;--pf-accent:#235b8b;--pf-border:#819fbd;--pf-paper:#f7fbfe;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
+.yuruori-header{background:linear-gradient(#f9fdff,#dceaf6 48%,#c5dbed 49%,#e1edf6);border-bottom:3px double #7598b9;box-shadow:0 2px #fff,0 4px #9cbad044}
+.yuruori-header .site-logo{border:1px solid #7899b8;box-shadow:inset 1px 1px white,2px 2px #9bb6cf;background:linear-gradient(135deg,#faffff,#cce7fb)}
+.yuruori-header .logo-mark{border:2px outset #8fb9de;background:linear-gradient(#fff4cc,#b8ddfa);color:#245985;border-radius:2px;box-shadow:1px 1px #8aa5bc}
+.yuruori-header .logo-text{color:#245985;text-shadow:1px 1px white,2px 2px #b7d2e8}
+.yuruori-header .site-nav a,.yuruori-header .nav-toggle{border:1px solid #6f95b8;background:linear-gradient(#fff 0%,#e3f2fd 46%,#c4ddf3 48%,#e3f0fa 100%);box-shadow:inset 1px 1px #fff,1px 2px #90afc8;color:#274f77;border-radius:2px}
+.pf-welcome{border-bottom:1px dashed #83a4c1;margin-bottom:8px;padding:4px 5px 8px;font-family:Verdana,Meiryo,sans-serif;letter-spacing:.12em}
+.pf-path{background:linear-gradient(#e2edf7,#fff);border:1px solid #91aac2;box-shadow:inset 1px 1px #b6c9d9,1px 1px white;font-family:Verdana,Meiryo,sans-serif}
+.pf-window{border:1px solid #668bab;border-radius:3px;box-shadow:inset 0 0 0 2px #eaf4fc,2px 2px #fff9,4px 4px #7697b62b;background:#f6faff}
+.pf-bar{background:linear-gradient(#ecf7ff 0%,#bfdcf3 42%,#a1c3e3 45%,#c6def0 100%);border-bottom:1px solid #7398b7;box-shadow:inset 0 1px white,inset 0 -1px #eaf7ff;color:#254b70;min-height:33px;padding:5px 9px;letter-spacing:.09em;font-family:Verdana,Meiryo,sans-serif}
+.pf-bar h2 small{font-weight:500;letter-spacing:0;color:#365879}
+.pf-bar-blue{background:linear-gradient(#f0f0ff,#d9d9f2 45%,#c0c7e7 46%,#dce0f2)}
+.pf-bar-yellow{background:linear-gradient(#fffbed,#f5e7bb 45%,#e5d29b 46%,#f6edce);color:#65522d}
+.pf-bar>span:last-child{border:1px solid #8aa9c4;box-shadow:inset 1px 1px white;background:#edf6fbb0;line-height:1.2;padding:2px 5px;border-radius:2px;letter-spacing:2px;font-size:11px;white-space:nowrap}
+.pf-intro-body{position:relative;isolation:isolate;background:radial-gradient(ellipse at 85% 30%,#c6e5fa80,transparent 65%),repeating-linear-gradient(0deg,#ffffff60 0 1px,transparent 1px 5px),linear-gradient(100deg,#fff,#eff7ff);border:4px solid #f5faff;outline:1px solid #b0c9df;outline-offset:-5px}
+.pf-intro-copy{position:relative}.pf-intro h1{font-weight:900;color:#275b8a;text-shadow:1px 1px #fff,3px 3px #b7d5ed;letter-spacing:-.055em}
+.pf-kicker{border:1px solid #8eabc4;border-left:4px solid #7da9d1;background:linear-gradient(#fff,#e1eef8);box-shadow:1px 1px white;font-family:Verdana,Meiryo,sans-serif;font-size:10px}
+.pf-art{border:3px ridge #a8c1da;background:#fff;padding:7px;box-shadow:3px 3px #c1d5e6;position:relative}
+.pf-art::after{content:'✦';top:-13px;right:-9px;color:#f8df93;text-shadow:1px 1px #6388a5,2px 2px white}
+.pf-body{background:linear-gradient(#fff8,#eef6fd70);box-shadow:inset 1px 1px #fff}
+.pf-section-lead{padding:0 0 8px;border-bottom:1px dashed #9bb6ce;margin-bottom:12px!important;font-size:13px}
+.pf-work{border:1px solid #829fbb;box-shadow:2px 2px #c5d6e6,inset 0 0 0 1px white;background:linear-gradient(#fff,#f2f7fb);padding:3px;transition:box-shadow .15s,border-color .15s}
+.pf-work:hover{border-color:#426e96;box-shadow:3px 3px #9bb9d5}
+.pf-home #works .pf-cover{position:relative;isolation:isolate;justify-content:flex-end;gap:4px;min-height:148px;aspect-ratio:auto;padding:24px 6px 12px;border:1px solid #7f9bb7;box-shadow:inset 0 0 0 2px #ffffff4d;text-align:center;background-position:center;background-size:cover;background-repeat:no-repeat}
+.pf-cover>span,.pf-cover-orb{display:none}
+.pf-home #works .pf-cover strong,.pf-home #works .pf-cover small{position:relative;z-index:1;max-width:100%;line-height:1.35;overflow-wrap:anywhere;text-shadow:0 1px 1px #fff5}
+.pf-home #works .pf-cover strong{font-size:clamp(14px,1.8vw,20px);font-weight:900}
+.pf-home #works .pf-cover small{font-size:8px;font-family:Verdana,sans-serif;letter-spacing:.05em}
+.pf-catalog{background:#f6fbffeb;color:#2d4f72;border:1px solid #9cb8cf;box-shadow:1px 1px #23456c33;font-size:8px;top:5px;left:5px;z-index:2}
+.pf-open-mark{font-size:10px;right:4px;bottom:4px;background:#fff9;color:#224c73;border:1px solid #abc1d5;padding:0 3px;line-height:1.4}
+.pf-home #works .pf-cover-space{background-image:linear-gradient(transparent 40%,#10234bd9 78%),url("../decor/space.svg");color:#fff9dc}
+.pf-home #works .pf-cover-draw{background-image:linear-gradient(transparent 38%,#ccebf4ef 75%),url("../decor/draw.svg");color:#204b6a}
+.pf-home #works .pf-cover-moon{background-image:linear-gradient(transparent 40%,#393563e8 78%),url("../decor/moon.svg");color:#fff8d9}
+.pf-home #works .pf-cover-comic{background-image:linear-gradient(transparent 40%,#f9edc3f2 78%),url("../decor/comic.svg");color:#56432d}
+.pf-home #works .pf-cover-aqua{background-image:linear-gradient(transparent 40%,#c4ede9ee 78%),url("../decor/aqua.svg");color:#1b5761}
+.pf-home #works .pf-cover-cafe{background-image:linear-gradient(transparent 40%,#f8e6c9f2 78%),url("../decor/cafe.svg");color:#62432d}
+.pf-card-body{padding:9px 8px 7px}.pf-tag{font-size:9px;background:linear-gradient(#fff,#e0edf7);border:1px solid #acc2d6;border-radius:0;color:#3d6183;letter-spacing:.03em}.pf-card-body h3{border-left:3px solid #86acd1;padding-left:6px;color:#264f76;font-size:14px}.pf-card-body p{line-height:1.7;font-size:12px}
+.pf-button,.pf-work .pf-work-link{border:1px solid #7394b1;border-radius:2px;background:linear-gradient(#fff 0%,#e8f2fa 46%,#c7dcee 49%,#e0edf7 100%);box-shadow:inset 1px 1px #fff,inset -1px -1px #9db7cd,1px 2px #bfd0df;color:#254e75}
+.pf-primary{background:linear-gradient(#80b0df,#4e84ba 47%,#35669b 49%,#6698c6);color:#fff;text-shadow:0 1px #30567b}
+.pf-button:hover,.pf-work .pf-work-link:hover{background:#fff2c7;color:#254e75;text-shadow:none}
+.pf-directory a{background:linear-gradient(90deg,#e4eff8 0 27px,transparent 27px);padding-left:3px}.pf-profile img{border:3px ridge #94b6d2;box-shadow:2px 2px #c2d6e6}.pf-counter>strong{background:repeating-linear-gradient(90deg,#142e49 0 20px,#2e4a62 20px 21px);color:#d9f6ff;text-shadow:0 0 6px #a7e6ff;box-shadow:inset 0 2px 5px #0005}.pf-banner{width:110px;min-width:0;background:repeating-linear-gradient(135deg,#eff7ff 0 6px,#d8e8f5 6px 12px);border:3px double #648aaf;box-shadow:1px 2px #b1c9dc}.pf-sample{border:1px dashed #8caac5;background:linear-gradient(#fff,#ecf5fc)}.pf-link-grid{gap:2px;background:#b4cce0;border:1px solid #9ab6d0}.pf-link-grid a{background:linear-gradient(#fff,#eef6fc);padding:9px 8px}.pf-link-grid a:hover{background:#fff1c8}
+@media(max-width:699px){.pf-home #works .pf-cover{min-height:128px;padding:22px 4px 12px}.pf-home #works .pf-cover strong{font-size:clamp(12px,3.6vw,15px)}.pf-home #works .pf-cover small{font-size:7px}.pf-card-body h3{font-size:13px}.pf-intro-body{padding:12px}.pf-bar h2 small{margin-left:4px}.pf-work{padding:2px}}
+@media(prefers-reduced-motion:reduce){.pf-work{transition:none}}
