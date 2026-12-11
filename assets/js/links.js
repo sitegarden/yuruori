@@ -1,6 +1,5 @@
-import { db, auth, googleProvider, collection, doc, addDoc, getDoc, getDocs, setDoc, updateDoc, query, where, orderBy, limit, serverTimestamp, increment, signInWithPopup, signOut, onAuthStateChanged } from "./sdk.js";
 import { makeUrl } from "./layout.js";
-import { escapeHtml } from "./post-validation.js";
+const escapeHtml = value => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#39;");
 
 const linkGroups = {
   main: [
@@ -99,9 +98,9 @@ const linkGroups = {
       description: "ゲーム置き場。"
     },
     {
-      title: "OCFA",
-      url: "pages/ocfa.html",
-      description: "オリキャラ関連サイトの案内。"
+      title: "レアキャラ性格診断",
+      url: "type/index.html",
+      description: "キャラクターカードと性格診断。"
     },
     {
       title: "音楽メモ",

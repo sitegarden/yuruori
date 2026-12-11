@@ -1,5 +1,5 @@
 import { db, auth, googleProvider, collection, doc, addDoc, getDoc, getDocs, setDoc, updateDoc, query, where, orderBy, limit, serverTimestamp, increment, signInWithPopup, signOut, onAuthStateChanged } from "./sdk.js";
-import { setupSiteHeader, setupSiteFooter, setupMobileNav, setupCurrentNav } from "./layout.js";
+
 
 const visitorCount = document.getElementById("visitorCount");
 const todayCount = document.getElementById("todayCount");
@@ -191,10 +191,6 @@ async function setupVisitorCounter() {
   }
 }
 
-setupSiteHeader();
-setupSiteFooter();
-setupMobileNav();
-setupCurrentNav();
 
 setupVisitorCounter();
 
